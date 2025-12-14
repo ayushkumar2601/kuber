@@ -9,7 +9,7 @@ View/copy public & private keys
 
 View/copy a secure recovery phrase
 
-Switch between list + grid layouts
+Switch between list + grid layouts 
 
 Toggle advanced security mode
 
